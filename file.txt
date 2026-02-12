@@ -2,4 +2,3 @@ first commit
 edit on master
 nouvelle fonctionnalite
 encore
-progression
